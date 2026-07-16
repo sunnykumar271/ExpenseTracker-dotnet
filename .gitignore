@@ -1,0 +1,22 @@
+# Visual Studio / ASP.NET build artifacts
+.vs/
+.vscode/
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.pdb
+*.log
+
+# Local environment and secrets
+Web.config
+Web.Debug.config
+Web.Release.config
+App_Data/
+*.pubxml
+*.pubxml.user
+
+# Keep a safe example template
+!Web.config.example
